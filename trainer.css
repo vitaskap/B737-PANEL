@@ -1,0 +1,32 @@
+#trainerTools{position:absolute;top:12px;left:12px;width:min(570px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;box-sizing:border-box;padding:15px;background:#131d25f5;border:1px solid #526879;border-radius:10px;color:#ecf2f6;box-shadow:0 8px 35px #0008;z-index:2}
+#trainerTools h2,#trainerTools h3,#trainerTools h4{margin:0 0 10px}
+#trainerTools h2{font-size:16px}#trainerTools h3{font-size:14px;letter-spacing:.07em}
+#trainerTools p{color:#c1d0d9;font-size:13px;line-height:1.5;margin:8px 0}
+#trainerFeedback:empty,#trainerGroups:empty{display:none}
+#trainerTools #trainerFeedback{color:#ffcf80}
+.trainer-title,.trainer-actions,.diagram-tabs{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.trainer-title{justify-content:space-between;margin-bottom:12px}
+#trainerTools label{display:flex;align-items:center;gap:8px;margin:9px 0;font-size:13px}
+#trainerTools input[type=number]{width:70px}
+#trainerTools select,#trainerTools input[type=number]{background:#21313e;color:inherit;border:1px solid #526879;border-radius:4px;padding:4px}
+.trainer-engine-grid,.trainer-light-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.trainer-engine-grid article{padding:9px;border:1px solid #364d5b;border-radius:6px}
+.trainer-engine-grid output{font:13px monospace;color:#a7ecd2}
+#trainerTools .trainer-light{margin:0;padding:6px;border:1px solid #364d5b;border-radius:5px;flex-wrap:wrap}
+.trainer-light i{font-style:normal;color:#aebfca;font-size:11px;margin-left:auto}
+.trainer-light[data-active=true] i{color:#a7ecd2}
+#trainerCaution{color:#b6ab96;border-color:#726a55}
+#trainerCaution.caution-lit{background:#ffb847;color:#201403;border-color:#ffcf80}
+#trainerGroups{color:#ffcf80;font-size:11px}
+#trainerCautionList{white-space:pre-line;font:13px/1.6 monospace;color:#ffcf80}
+.diagram-rows{margin:12px 0;display:grid;gap:8px}
+.diagram-lane{display:flex;gap:12px;flex-wrap:wrap}
+.diagram-node{position:relative;text-align:left;display:grid;gap:3px;min-width:78px;flex:1 1 78px;color:#b9c9d4}
+.diagram-node+.diagram-node:before{content:'›';position:absolute;left:-10px;top:32%;color:#aebfca}
+.diagram-node span{font-size:11px}.diagram-node.diagram-live{background:#18423b;border-color:#5bba9e;color:#e2fff5}
+#trainerTools button[aria-pressed=true],button[data-trainer-tab][aria-expanded=true]{outline:2px solid #8ed6ff;outline-offset:-2px}
+.diagram-detail{background:#1e2c36;border-radius:6px;padding:9px;font-size:13px}
+@media(max-width:550px){.trainer-engine-grid,.trainer-light-grid{grid-template-columns:1fr}}
+.diagram-node.diagram-flow:before{color:#7ce9c1}
+.trainer-light[data-active=true] i::before{content:'●';margin-right:5px}
+canvas#panelLabels{position:absolute;inset:0;pointer-events:none}
